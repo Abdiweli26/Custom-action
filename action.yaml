@@ -3,7 +3,7 @@ name : My Action
 description : Greet someone and record the time 
 
 inputs:
-  who:
+  who-to-greet:
     description: who to greet
     required: true
     default: World
